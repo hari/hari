@@ -9,6 +9,6 @@
 
 💬 Feel free to reach out if you're interested in **collaborating** on **web development**, **AI**, or **any tech-related stuff**!
 
-🔗 [LinkedIn](https://www.linkedin.com/in/harimanok) | [Twitter](https://twitter.com/harimanok_)
+🔗 [hariwho.com](https://hariwho.com) | [LinkedIn](https://www.linkedin.com/in/harimanok) | [Twitter](https://twitter.com/harimanok_)
 
 ⚡ Fun fact: I’m learning **guitar solos** inspired by David Gilmour and Mark Knopfler 🎸
